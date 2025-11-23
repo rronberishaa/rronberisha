@@ -3,25 +3,26 @@ ul{
 	margin:0;
 	padding:0;
 	overflow:hidden;
-	background: darkolivegreen;
+	background: teal;
 }	
 li{
 	float:left;
+	font-family: 'Arial Black', Gadget, sans-serif;
 }	
 li a{
 	display:block;
 	color:whitesmoke;
-    margin: 5px;
-	padding:16px;
+    margin: 20px;
+	padding:5px;
 	text-align:left;
 	text-decoration:none;
 }
 li a:hover{
-	background-color: olivedrab;
+	background-color: pink;
 }
 
 footer{
-	background:darkolivegreen;
+	background:teal;
 	color:white;
 	padding:15px;
 	width:100%;
@@ -30,6 +31,61 @@ footer{
 }
 
 .home{
-    margin:20px;
-    background-image: url('C:\Users\maxhu\OneDrive\Desktop\SEMESTRI 3\Dizajn dhe Zhvillim i Uebit/gym.png');
+	padding-top: 0;
+    margin:0;
+    background-image: url(bi.avif);
+	height:700px;
+	background-size: cover;
+	background-position: center;
 } 
+
+h2{
+	color: white;
+	text-align: center;
+	padding-top: 30px;
+	font-size: 50px;
+	font-family: 'Arial Black', Gadget, sans-serif;
+}
+p{
+	color: white;	
+	font-size: 15px;
+	text-align: center;
+}
+
+hr{
+	border: 1px solid pink;
+	margin-bottom: 20px;
+}
+
+.ab{
+	padding: 20px;
+	text-align: center;
+	font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+.a1{
+	font-size: 30px;
+	color: rgb(42, 123, 115);
+	text-align: left;
+	margin-left: 35px;
+	font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+#zen{
+	font-size: 15px;
+	color: rgb(42, 123, 115);
+	text-align: left;
+	margin-left: 20px;
+	font-weight: bold;
+	font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+#anash{
+	font-size: 15px;
+	color: rgb(42, 123, 115);
+	text-align: left;
+	margin-left: 20px;
+	font-weight: bold;
+	width: 20%;
+	float: right;
+}
