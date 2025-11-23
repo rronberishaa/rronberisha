@@ -1,0 +1,35 @@
+ul{
+	list-style-type:none;
+	margin:0;
+	padding:0;
+	overflow:hidden;
+	background: darkolivegreen;
+}	
+li{
+	float:left;
+}	
+li a{
+	display:block;
+	color:whitesmoke;
+    margin: 5px;
+	padding:16px;
+	text-align:left;
+	text-decoration:none;
+}
+li a:hover{
+	background-color: olivedrab;
+}
+
+footer{
+	background:darkolivegreen;
+	color:white;
+	padding:15px;
+	width:100%;
+	bottom:0;
+	position:fixed;
+}
+
+.home{
+    margin:20px;
+    background-image: url('C:\Users\maxhu\OneDrive\Desktop\SEMESTRI 3\Dizajn dhe Zhvillim i Uebit/gym.png');
+} 
